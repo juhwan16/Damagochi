@@ -1,16 +1,29 @@
-# damagochi
+# Damagochi
 
-A new Flutter project.
+SNS 사용 시간을 관리하면서 가상 반려 캐릭터를 성장시키는 **Flutter 앱**입니다.
 
-## Getting Started
+## Highlights
 
-This project is a starting point for a Flutter application.
+- 캐릭터 선택과 커스터마이징
+- 앱 내 설정 화면
+- 로컬 상태 저장을 위한 `shared_preferences`
+- 한붓그리기 기반 미니게임과 XP·코인 보상
+- 레벨, 꾸미기, 캐릭터 상태를 활용한 게임화 UI
 
-A few resources to get you started if this is your first Flutter project:
+## Tech stack
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- Flutter / Dart
+- Material 3
+- shared_preferences
+- flutter_svg
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Run locally
+
+```bash
+flutter pub get
+flutter run
+```
+
+## Status
+
+개인 Flutter 프로젝트입니다. 현재 저장소에는 앱 소스와 에셋이 포함되어 있으며, 서버 연동 없이 기기 내 상태를 중심으로 동작합니다.
